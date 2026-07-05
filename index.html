@@ -1,0 +1,13 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Ramenlytics | Redirecting...</title>
+    <script>
+        // Route the user to the correct landing page for their role.
+        const role = (new URLSearchParams(window.location.search).get('role') || sessionStorage.getItem('account_type') || 'admin').toLowerCase();
+        window.location.replace(role === 'staff' ? 'inventory.html' : 'overview.html');
+    </script>
+</head>
+<body></body>
+</html>

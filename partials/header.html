@@ -1,0 +1,18 @@
+<header class="header">
+    <div class="d-flex align-items-center gap-3">
+        <button class="btn d-lg-none p-0" onclick="toggleMobileSidebar()"><i class="bi bi-list fs-3"></i></button>
+        <div class="header-title fw-bold" id="header-title">SHOKUNIN TERMINAL</div>
+    </div>
+    <div class="d-flex align-items-center gap-4">
+        <div class="bell-container" onclick="showLowStockAlert()">
+            <i class="bi bi-bell-fill fs-5"></i>
+            <div class="notif-badge" id="alert-dot"></div>
+        </div>
+        <div id="timer-display" style="font-size: 0.7rem; color: #999; font-weight: 700;">05:00</div>
+        <button onclick="toggleTheme()" style="background:none; border:1px solid #ddd; border-radius:8px; padding:4px 8px;"><i class="bi bi-moon-stars"></i></button>
+        <div class="user-pill d-none d-md-block" style="background:var(--card-bg); padding:5px 12px; border-radius:10px; font-size:0.7rem; font-weight:700; border:1px solid #eee;">
+            <span id="display-role">...</span>
+        </div>
+        <button class="btn btn-dark btn-sm fw-bold" onclick="handleLogout()">LOGOUT</button>
+    </div>
+</header>
